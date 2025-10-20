@@ -1,0 +1,33 @@
+// Better-T-Stack configuration file
+// safe to delete
+
+{
+  "$schema": "https://r2.better-t-stack.dev/schema.json",
+  "version": "3.2.5",
+  "createdAt": "2025-10-20T18:43:31.515Z",
+  "database": "postgres",
+  "orm": "prisma",
+  "backend": "fastify",
+  "runtime": "node",
+  "frontend": [
+    "tanstack-router",
+    "native-nativewind"
+  ],
+  "addons": [
+    "fumadocs",
+    "pwa",
+    "starlight",
+    "tauri",
+    "turborepo"
+  ],
+  "examples": [
+    "ai",
+    "todo"
+  ],
+  "auth": "better-auth",
+  "packageManager": "npm",
+  "dbSetup": "none",
+  "api": "orpc",
+  "webDeploy": "wrangler",
+  "serverDeploy": "none"
+}
